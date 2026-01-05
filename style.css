@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.home-page {
+    font-family: "Roboto";
+    font-size: 20px;
+    color: #03174c;
+    padding: 12px;
+
+}
+
+.bg-image {
+    background-image: url("https://new-assets.ccbp.in/frontend/static-website/moon-stars-bg.png");
+    height: 100vh;
+    background: cover;
+
+    text-align: center;
+}
+
+.spacing {
+    padding: 80px;
+}
+
+.heading {
+    color: #ffffff;
+    font-family: "Bree Serif";
+    font-size: 24px;
+}
+
+.para {
+    color: #ffffff;
+    font-family: "Bree Serif";
+    font-size: 11px;
+}
+
+.night-island {
+    border-radius: 15px;
+    background-image: url("https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/moon-bg.png");
+    height: 50vh;
+    background-size: cover;
+}
+
+.spacing1 {
+    margin: 30px;
+    height: 28vh;
+}
+
+.island-heading {
+    font-family: "Bree Serif";
+    color: #ffe7bf;
+    font-size: 24px;
+    padding: 40px;
+}
+
+.button {
+    color: #ffffff;
+    background-color: #8e97fd;
+    font-size: 10px;
+    border-radius: 20px;
+    width: 80px;
+    height: 30px;
+}
+
+.detail-page-image {
+    height: 50vh;
+    width: 100vw;
+    border-radius: 0px;
+}
+
+.bg-color {
+    background-color: #03174c;
+    width: 100vw;
+    height: 70vh;
+    padding: 10px;
+}
+
+.night-island-heading {
+    color: #ffffff;
+    font-family: "Bree Serif";
+    font-size: 26px;
+    font-weight: 400;
+
+}
+
+.detail-page-para {
+    color: #98a1bd;
+    font-family: "Bree Serif";
+    font-size: 12px;
+}
+
+.related-heading {
+    color: #ffffff;
+    font-family: "Bree Serif";
+    font-size: 14px;
+    font-weight: 400;
+
+}
+
+.detail-page-small-images {
+    height: 110px;
+    width: 150px;
+    padding: 5px;
+}
+
+.moon-clouds {
+    color: #ffffff;
+    font-family: "Bree Serif";
+    font-size: 11px;
+    padding: 5px;
+}
+
+.detail-page-button {
+    color: #ffffff;
+    background-color: #8e97fd;
+    font-size: 10px;
+    border-radius: 20px;
+    width: 80px;
+    height: 30px;
+}
